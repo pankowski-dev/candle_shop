@@ -1,0 +1,30 @@
+body{
+    background-color: $bg_color1;
+}
+
+.bg-{
+    &bg{
+        background-color: $bg_color1!important;
+    }
+}
+
+.mh-{
+    &25vh{
+        min-height: 25vh;
+    }
+    &50vh{
+        min-height: 50vh;
+    }
+    &75vh{
+        min-height: 75vh;
+    }
+    &100vh{
+        min-height: 100vh;
+    }
+}
+
+.text-{
+    &bg{
+        color:$bg_color1;
+    }
+}
