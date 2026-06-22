@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(196, 190, 176);
+}
+
+.bg-bg {
+  background-color: rgb(196, 190, 176) !important;
+}
+
+.mh-25vh {
+  min-height: 25vh;
+}
+.mh-50vh {
+  min-height: 50vh;
+}
+.mh-75vh {
+  min-height: 75vh;
+}
+.mh-100vh {
+  min-height: 100vh;
+}
+
+.text-bg {
+  color: rgb(196, 190, 176);
+}
+
+/*# sourceMappingURL=styles.css.map */
